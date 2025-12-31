@@ -1,0 +1,3 @@
+conda activate arus_gpt
+C:\Users\MDARIF\arus_gpt
+python run.py
